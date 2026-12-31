@@ -1,1 +1,10 @@
-placeholder
+reference_id,location,scope,material_or_product,min_temp_c,max_temp_c,service_basis,status,source,locator
+LU-01,motor sleeve bearings,OEM documentary,SAE 20 medium mineral oil,,,motor nameplate governs relubrication,verify actual motor before service,https://c.searspartsdirect.com/doc/1107286L,p 38
+LU-02,tilt/elevation threads and pivot nuts,OEM documentary,SAE 20 or 30 engine oil,,,occasional after cleaning,verify application and existing condition,https://c.searspartsdirect.com/doc/1107286L,p 39
+LU-03,cradle/guard/miter/fence bearing points,OEM documentary,SAE 20 or 30 engine oil,,,occasional,avoid migration to friction surfaces; actual surfaces unresolved,https://c.searspartsdirect.com/doc/1107286L,p 39
+LU-04,flexible core,OEM documentary,general-purpose bearing grease,-40,,80-100 h sustained-use discussion; inspect condition after storage,no overpacking; no grease qualified,https://c.searspartsdirect.com/doc/1107286L,p 39
+LU-05,table surface,OEM documentary,automotive-type wax,,,,compatibility and transfer unresolved,https://c.searspartsdirect.com/doc/1107286L,p 38
+LU-06,motor sleeve bearings,candidate catalog,3-IN-ONE Motor Oil SAE 20,,,,conditional; actual nameplate/wick/compatibility needed,https://3inone.com/product/3-in-one-motor-oil/,CP-008
+LU-07,flexible core,candidate catalog,SKF LGMT 2,-30,120,,fails factory low-temperature screen,https://www.skf.com/us/products/lubrication-management/lubricants/general-purpose-nlgi2,CP-008
+LU-08,flexible core,candidate catalog,SKF LGWM 2,-40,110,,temperature screen only; no qualification,https://www.skf.com/us/products/lubrication-management/lubricants/high-load-wide-temperature,CP-008
+LU-09,flexible core,candidate catalog,SKF LGLT 2,-50,,,temperature screen only; no qualification,https://www.skf.com/ca/en/products/lubrication-management/lubricants/low-temperature-extremely-high-speed,CP-008
