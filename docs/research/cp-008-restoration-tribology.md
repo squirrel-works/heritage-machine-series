@@ -56,7 +56,7 @@ Extend CP-004/005, not a machining drawing. At nominal **reference** 1 mechanica
 | Arbor/retention and bearings | OEM reference, full markings, measured journal and housing, fit/clearance and closure, loads, rotational speed | Bearing/shaft specialist fit review and secure retention; no generic 6202 substitution. |
 | Guard/spreader/insert | Actual swept volume, mount, blade and kerf compatibility, strength/stiffness and retention | Verify all safety functions and permitted use modes; no geometry from drawing scale. |
 | Motor/electrical | Plate and installed configuration, cord/controls, proper protection, duty and fit | Qualified electrical service; no capacitor or motor substitute released. |
-| Stand/table/rails | Integrity, actual load path, flatness, support area, fasteners and interfaces | Preserve stability under expected load and motion; do not weld/crystallize unknown castings or load unknown damaged material. |
+| Stand/table/rails | Integrity, actual load path, flatness, support area, fasteners and interfaces | Preserve stability under expected load and motion; do not weld unknown castings, attempt unqualified structural repairs or load damaged material. |
 
 ## 4. Prospective maintenance record (not a new factory schedule)
 
