@@ -1,0 +1,1 @@
+measurement_id,specimen_id,revision,status,quantity,configuration,datum,position,units,raw_readings_ref,value,uncertainty,coverage_factor,uncertainty_method,instrument_id,calibration_reference,ambient_temperature_c,relative_humidity_pct,measurement_date,contributor_id,evidence_level,notes
