@@ -1,1 +1,6 @@
-placeholder
+reference_id,component,scope,model_or_part,bore_mm,od_mm,width_mm,clearance,closure,status,source,locator
+BR-01,arbor ball bearing,OEM documentary,3509,,,,,,unresolved,https://c.searspartsdirect.com/doc/1107286L,Fig 2 key 42
+BR-02,arbor comparison,candidate catalog,6202ZZ,15.000,35.000,11.000,CN,double shield,not qualified; incompatible if journal is 15.875 mm,https://bearingfinder.ntnamericas.com/item/deep-groove-ball-bearings/single-row-radial-ball-bearings/6202zz,CP-005
+BR-03,arbor comparison,candidate catalog,6202ZZ/15.875,15.875,35.000,11.000,CN,double shield,not qualified; nominal bore lead only,https://bearingfinder.ntnamericas.com/item/deep-groove-ball-bearings/single-row-radial-ball-bearings/6202zz-15-875,CP-005
+BR-04,motor end-shield bearings,OEM documentary,62855,,,,,,sleeve type; actual motor and markings unverified,https://c.searspartsdirect.com/doc/1107286L,p 38; CP-006
+BR-05,motor end-shield bearings,other specimen photo,62855 / C55DFC-2045,,,,,,sleeve type on HE9802 only,https://d323w7klwy72q3.cloudfront.net/i/a/2020/20201028ve/HE9802M.JPG,CP-011
