@@ -13,7 +13,7 @@ Manual mirrors: https://manualsfile.com/product/k2vms0hzzq0.html ; https://userm
 ## Gaps
 Manufacturing dates, OEM attribution, engineering drawings, service bulletins, alternative manual revisions, historical catalogs and applicable ANSI edition not established. Manual print date is not machine manufacture date. Physical nameplates required. Further archival searches and page-image verification remain pending; no claim of source exhaustion.
 
-## CP-012 cross-reference supplement (2026-12-31 research, integrated 2027-01-01 UTC)
+## CP-012 cross-reference supplement (2026-12-31)
 
 Retain the original SRC IDs. Supplemental references below are descriptive locators, not assignments of new provenance-database primary keys. Dates refer to the cited prior checkpoint's review, not a new availability check. Source assertions and limits remain in the individual reports; the index does not create new evidence or establish an owner's specimen.
 
