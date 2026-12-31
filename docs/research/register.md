@@ -1,5 +1,5 @@
 # Research register — Craftsman 113.241680
-2026-12-31 current-state overlay through CP-012. This register supersedes the initial status descriptions only; existing decisions, evidence and formal execution plan remain intact. GitHub is authoritative. Sequential research tranche numbers CP-002–012 are not the same as the eight formal HMS-CP gates in [execution-plan.md](execution-plan.md). PR merge records preserve evidence, not gate closure or engineering approval.
+2026-12-31 current-state overlay through CP-013. This register supersedes the initial status descriptions only; existing decisions, evidence and formal execution plan remain intact. GitHub is authoritative. Sequential research tranche numbers CP-002–013 are not the same as the eight formal HMS-CP gates in [execution-plan.md](execution-plan.md). PR merge records preserve evidence, not gate closure or engineering approval.
 
 ## Current status (all open except limited documentary tasks)
 | ID | Investigation | Evidence / current status | Formal checkpoint |
@@ -28,14 +28,14 @@
 | HMS-R022 | Preventive maintenance | CP-008 service record and conditional checks; schedule beyond factory guidance unverified, as-found service baseline pending. | HMS-CP-005 |
 | HMS-R023 | Copyright and publication compliance | [CP-010](cp-010-provenance-runtime-release-audit.md), no copied manual scan content in new work; release/artifact license audit pending. | HMS-CP-007 |
 | HMS-R024 | Provenance database implementation | CP-010 runtime proof: nine schema files applied in WASM PostgreSQL, all seed placeholders failed; tested integrity gaps. Native/AGE/migration/CI and decisions remain open. | HMS-CP-007 |
-| HMS-R025 | Independent technical verification | CP-006–012 source images, calculations and runtime dataset/artifact checks documented; no specimen validation and no integrated manuscript/build release. | HMS-CP-008 |
+| HMS-R025 | Independent technical verification | CP-006–012 source images, calculations and runtime dataset/artifact checks documented; no specimen validation. First-pass [restoration volume draft](../../series/craftsman-113241680/manuscript/volume-01-restoration/index.md) integrated; no build or publication release. | HMS-CP-008 |
 
 ## Dependencies by action
-**Independent research still possible:** targeted history/OEM archival-source access if obtainable; source/claim catalog expansion and remaining part image comparison; provenance implementation and publishing tests consistent with ADRs, manuscript assembly from verified sources; non-fabrication diagrams/measurement templates. No release until cross-references, rights and technical assertions pass review. Do not repeat earlier completed searches unless new evidence warrants it.
+**Independent research still possible:** targeted history/OEM archival-source access if obtainable; source/claim catalog expansion and remaining part image comparison; provenance implementation and publishing tests consistent with ADRs, remaining manuscript assembly from verified sources; non-fabrication diagrams/measurement templates. No release until cross-references, rights and technical assertions pass review. Do not repeat earlier completed searches unless new evidence warrants it.
 
 **Physical observation:** accurate model and motor plates, complete as-found upper/underside configuration, guard and fence condition, measured table/slots/insert and drive interfaces. Obtain internal markings or electrical/structural evidence during qualified service rather than disassembling only for the register. No owner response assumed; defer actual selection and dimensioned CAD.
 
 **Decision gates after evidence:** no unresolved changes to historical volume/repository organization without owner decision (decision-reconciliation.md); no purchases, scope expansion, fabrication or operation authorized by merged research. Need explicit material, component, safety, build and commissioning dispositions.
 
 ## Gate status
-HMS-CP-001 reconciliation audit authored and merged; baseline preserved but unresolved decisions remain. HMS-CP-002–006 have materially advanced documentary evidence (CP-002–009, CP-011–012); further independent and physical evidence remains. HMS-CP-007 has runtime and release audit but implementation outstanding; HMS-CP-008 release remains blocked. There is no defensible overall completion percentage.
+HMS-CP-001 reconciliation audit authored and merged; baseline preserved but unresolved decisions remain. HMS-CP-002–006 have materially advanced documentary evidence (CP-002–009, CP-011–013); further independent and physical evidence remains. HMS-CP-007 has runtime and release audit but implementation outstanding; HMS-CP-008 release remains blocked. There is no defensible overall completion percentage.
