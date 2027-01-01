@@ -32,14 +32,14 @@ Use the [blank record forms](../../series/craftsman-113241680/printable/) and [p
 
 - Native infrastructure: supply or authorize a **disposable** native PostgreSQL/Apache AGE environment, supported version and role/backup strategy before claiming deployment readiness. Execute clean and dirty migration, concurrency, permissions, recovery and graph traversal parity tests; candidate 010–013 status remains research-only. No production data action.
 - Publishing: review source-by-source/asset-by-asset rights, unresolved source claims and contradiction flags, chapter and volume coherence, exact release build, visual/font/link checks and EPUB conformance. Original text and code license policies do not authorize copying manufacturer material.
-- Organization: five current draft directories vs six-volume ledger/ADR conflict, prospective four-repository architecture, proposed constitution/provenance policy; preserve current tree and prior decisions until a specific owner decision. Not necessary to gather physical evidence.
+- Organization: five current draft directories and five numbered volumes in ledger/ADR vs a sixth folder reported in historical transcript validation, prospective four-repository architecture, proposed constitution/provenance policy; preserve current tree and prior decisions until a specific owner decision. Not necessary to gather physical evidence.
 - History: surviving authoritative records may require catalog/archive access through a library; accessible source leads are recorded in CP-011. No claim of exact historical production details or further paid source access. Do not contact or pay without authorization.
 
 ## Formal checkpoint disposition
 
 HMS-CP-001 baseline reconciliation remains documented with unresolved decision history; HMS-CP-002 source identity advanced, specimen/archive evidence unresolved; HMS-CP-003–006 remain physically blocked; HMS-CP-007 remains native/AGE, publishing/release CI and rights-blocked despite substantial local validation; HMS-CP-008 release **not authorized**. No overall percentage is supportable.
 
-Independent desk research is at a useful pause: repeat source searches or additional speculative drawings do not advance readiness without new evidence. This is a resumption point, not a declaration that all engineering work is finished. Update the register when physical observations, native test environment, authoritative archival evidence or a project decision actually arrive. Preserve existing evidence and merge research on dedicated branches only.
+Physical engineering is at a useful pause: do not create speculative drawings without new evidence. The later [CP-022 adversarial review](cp-022-adversarial-verification.md) adds source corrections, tested bounded database validation and explicitly identifies remaining independent editorial and provenance work. This is a resumption point, not a declaration that all engineering work is finished. Update the register when physical observations, native test environment, authoritative archival evidence or a project decision actually arrive. Preserve existing evidence and merge research on dedicated branches only.
 
 ## Disposable CI candidate
 

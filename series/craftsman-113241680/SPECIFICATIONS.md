@@ -1,6 +1,6 @@
 # Craftsman 113.241680 — documentary specification and qualification register
 
-**Draft, not released for fabrication, procurement or operation.** Current desk reference through CP-012. No specimen measured. Factory values are model-specific; other motor label, candidate catalog and analytical values are separate scopes. The [research register](../../docs/research/register.md) governs unresolved findings.
+**Draft, not released for fabrication, procurement or operation.** Current desk reference through CP-022. No specimen measured. Factory values are model-specific; other motor label, candidate catalog and analytical values are separate scopes. The [research register](../../docs/research/register.md) governs unresolved findings.
 
 ## Identity and documented configuration (evidence A)
 
@@ -27,7 +27,7 @@ The [parts ledger](PARTS_DATABASE.csv) retains 193 documentary entries with 164 
 
 | Assembly | Documentary identifier(s) | Status |
 |---|---|---|
-| Flexible drive and coupler | 62884, 62867 | Routing, geometry, wear, torque/bend/fatigue limits unknown |
+| Flexible drive and coupler | 62884, 62867 | Routing, geometry, wear, torque/bend/fatigue limits unknown; CP-022 conflicts in motor key length, retainer thread/washer and motor washer stack |
 | Arbor and ball bearing | 62897, 3509 | See [bearing table](BEARINGS.csv); no approved replacement |
 | Original motor | 62855 | Standalone catalog conflicts with S1 Fig. 9 capacitor and cord |
 | Original fence | 62773 | Restoration and alternate interface lead only |
@@ -35,7 +35,7 @@ The [parts ledger](PARTS_DATABASE.csv) retains 193 documentary entries with 164 
 | Under-table guards | 62869, 62870 | Separate function, retain in dust-control study |
 | Switch/outlet/key | 60374 / 60381 / 60256 | Deliberate restart and isolation require qualified review |
 
-[CP-004](../../docs/research/cp-004-drive.md) documents interfaces. [CP-011](../../docs/research/cp-011-visual-donor-motor-specimen.md) supersedes CP-004 OCR counts: 100/104 paired numbered IDs match 113.241691 in Figures 1–2, including all 52 in Fig. 2. Four differences remain. Neither a shared identifier nor a same-size candidate establishes interchangeability. Motor differs (62963 on 691); 62965 is its manual number. No purchasing decision.
+[CP-004](../../docs/research/cp-004-drive.md) documents interfaces. [CP-011](../../docs/research/cp-011-visual-donor-motor-specimen.md) supersedes CP-004 OCR counts: 100/104 paired numbered IDs match 113.241691 in Figures 1–2, including all 52 in Fig. 2. Four differences remain. Neither a shared identifier nor a same-size candidate establishes interchangeability. Motor differs (62963 on 691); 62965 is its manual number. No purchasing decision. [CP-022](../../docs/research/cp-022-adversarial-verification.md) independently reconfirms the 193 part IDs and identifies additional printed hardware/description conflicts; no geometry, fastener or lubricant approved.
 
 ## Other specimen, analytical and catalog evidence (not factory specification)
 

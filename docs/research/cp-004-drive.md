@@ -4,6 +4,8 @@
 
 Identify donor leads for 113.241680 and define what a shaft specialist would need to evaluate a replacement. Research only. No machine inspection, interchange approval or power test.
 
+**CP-011 and CP-022 overlays:** earlier OCR counts and donor motor reading below are historical, superseded by [CP-011 visual comparison](cp-011-visual-donor-motor-specimen.md) (100/104, donor motor 62963). [CP-022](cp-022-adversarial-verification.md) adds three original-manual hardware contradictions and confirms matched donor descriptions can differ; do not select any key, screw or washer from this table alone.
+
 ## Donor evidence
 
 The service catalog [C] associates 62884-CM with 113.241680, 113.241690, 113.241691 and the -CA variants of the latter two. Its previous ID P28136-CM is a search lead only. Availability requires sign-in. Sears [D] reports discontinued production and no substitute. Neither record establishes current stock.
@@ -20,9 +22,10 @@ From A, motor and shaft installation steps 3–12 and figures 1–2. Dimensions 
 
 | Interface | Factory evidence | What remains unknown |
 |---|---|---|
-| Motor to 62867 | Key 803744-1 is 3/16 inch square by 5/8 inch long. Two set screws retain the connector. Approximate seated clearance to end shield is 3/8 inch. | Bore, fit and socket geometry. The key does not size the flexible core. |
+| Motor to 62867 | Fig.1 key 43 (803744-1) lists 3/16 square × 5/8 in; p.15 loose-parts list gives 3/16 × 15/16 in. Length is disputed. Two set screws retain the connector. Approximate seated clearance to end shield is 3/8 inch. | Bore, fit and socket geometry. The key does not size the flexible core. |
 | Core to arbor | Square drive. About 1 inch exposed beyond small ferrule before engagement and about 3/4 inch inserted. | Across flats, corner form, socket depth and axial travel. Subtracting these two values does not establish end play. |
-| Small ferrule | Retainer with three 10-32 by 3/8 inch screws and No. 10 lock washers at arbor housing. | Seat diameter, shoulder and clamping geometry. |
+| Small ferrule | p.16 and Fig.2:43–44 describe 10-32 × 3/8 in and No.10 washers; p.15 loose list gives 8-32 × 3/8 in and No.8 washers. Thread/washer conflict unresolved. | Seat diameter, shoulder and clamping geometry. |
+| Motor mount washer stack | p.15 lists 17/64 ID washers and 5/16 carriage bolts; these nominal dimensions cannot freely pass if applied to the same stack. | Confirm actual installed stack, fit and the parts-table descriptions; no substitution. |
 | Motor end | Square core engages connector. Large ferrule seats to bead at motor cap and is supported by paired brackets. | Actual engagement, bead position, support fit and allowable movement. |
 
 ## Failure assessment
