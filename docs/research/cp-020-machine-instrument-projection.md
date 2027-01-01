@@ -1,0 +1,34 @@
+# CP-020 — ADR-0009 machine and instrument identities, seeds, graph export
+
+**Research candidate verified in disposable PostgreSQL-compatible WASM only. No operational deployment or fabrication authorization.** Date: 2027-01-01 UTC. Source baseline: `01db043e303d0b87ff2fe136d2423d06a5d89a47`.
+
+## Reconciliation
+
+[ADR-0009](../adr/ADR-0009%20%E2%80%93%20Provenance%20Database%20and%20Graph%20Schema.md) names machines and instruments as core entities and requires PostgreSQL to be authoritative and Apache AGE to be a projection. The original schema has only a free-text instrument name and calibration record, no machine/instrument entities, no typed endpoint kinds for them, and separate graph tables without projection parity. CP-016/017 strengthened the underlying schema without changing this model.
+
+| Item | Candidate treatment | Outstanding qualification |
+|---|---|---|
+| Machines/instruments | UUID and unique nonblank canonical ID, creation/update fields, immutable identity, registry triggers and ordinary FK links | No real machines/instruments created; actual identity and calibration evidence required |
+| Canonical foreign keys | Nullable machine links for assets, chapters, claims, procedures, measurements; instrument on measurements/calibrations; optional asset/procedure, chapter, claim contributor and relationship source links; measurement quantity | Legacy records remain untouched and unassigned; shared assets permitted. No guessed migration; verify scope of links |
+| Calibration | Keep dated calibration history; measurement blocker view includes missing machine/quantity/instrument, unassigned calibration instrument, mismatch and existing date/expiry/evidence fields | Recorded names do not establish identity. No mutable timeless in-date flag; interval evidence and physical suitability still needed |
+| Typed relationships | Add `calibrates`, `uses`, `measures` and object kinds `machine`, `instrument`; semantic direction review for nine ADR-defined kinds | Type existence/shape does not prove a relationship or its scientific meaning |
+| Graph | Live read-only relational vertices/edges with typed keys; explicit relationship ID and source; legacy node and multiset edge comparison | No AGE graph, loader, label/typed property deployment, native concurrent test or graph role review |
+| Seeds | Replace three invalid placeholder files with two enum assertions and a license no-op | License IDs and asset-specific rights must be reviewed explicitly |
+
+The series uses the existing naming convention (`canonical_id`, table-specific UUID keys), rather than renaming accepted legacy identifiers. `012` commits the enum additions before `013` references new values. Each migration commits separately. If the second fails, enum additions remain and the second must be repaired/reviewed before proceeding; do not blindly rerun 012.
+
+The graph vertex export includes minimal titles/keys and existing contributor/license/revision/event types, not private contact details or instrument serial numbers. These are *not* AGE properties or publication permission. Further property mapping, explicit label mapping, and traversal parity are deployment work. Historical graph nodes may contain different titles; missing/stale review flags are deliberate. Legacy edges lack a canonical relationship ID and source ID; the multiset comparison preserves duplicate counts but cannot prove full edge identity or provenance equivalence. Both exports reject direct automatic writes. No graph rebuild is run. Source rows remain the only authority.
+
+The chapter scope and measurement scope views report known mismatch, but are not comprehensive safety or publication constraints. They do not infer missing ownership; a NULL asset machine can denote an unassigned/shared asset. Related integrity gaps include contributor/claim/source attribution, machine-scoped chapter slugs and lifecycle states, source type/priority, instrument identity and calibration proof, role/deployment controls and review of deletion/ID reuse. Do not rewrite historical fields to force nominal ADR conformance. Native PostgreSQL version/migration compatibility and actual AGE use remain untested.
+
+## Executed verification
+
+Node.js v24.24.0, PGlite **0.6.4**, server-reported PostgreSQL 19.0 WASM, pgcrypto and citext extensions. A fresh disposable copy (synthetic records only), no real database URI or server. Native PostgreSQL and Docker executables were not available. All 38 checks in [test-machine-instrument-projection.mjs](../../scripts/test-machine-instrument-projection.mjs) passed. Re-ran unchanged CP-016/017 scripts: 33 and 30 checks passed respectively.
+
+Checks include legacy measurement/calibration exact row preservation; no inferred rows; identity/registry parity and constraints; three new relationship types, wrong typed endpoint and source rejection; correct/wrong calibration identity and expiry; chapter/procedure scope conflicts; semantic direction review; missing, matching, stale and duplicate graph projection; view write rejection; synthetic least-privilege insert; repeated seeds preserving an existing synthetic license. A first test expected permission-denied for a non-updatable union view; engine returned non-updatable-view error 55000. Corrected the assertion, and independently tested non-updatable edge projection using owner DELETE. Added explicit `OFFSET 0` to prevent the edge export being automatically updatable. Final pass includes that negative test.
+
+No production DB was accessed or modified. An empty blocker array or projection-difference result is not engineering safety, actual measurement validation or final release. CP-010's prior seed syntax failures remain valid at its historical commit; current seeds now execute, with no assignment of license data. See [database instructions](../../database/README.md).
+
+## Native and publishing gates
+
+On an approved isolated native PostgreSQL/AGE version, run baseline and ordered migrations against clean and inventoried copies; validate extensions, constraints, transaction boundaries, privilege isolation including view permissions, concurrent inserts/deletes, backup and restores, legacy data and explicit AGE graph traversal parity with canonical keys, properties and edge IDs. Require separate review before any deployment. Do not store secrets, private contributor information or actual instrument serials in this public repository. Licensed project content and referenced OEM material are distinct. Final release additionally requires rights, engineering and physical verification gates in the research register. The locked private npm research harness pins PGlite 0.6.4 and provides one combined check command; no npm publishing is enabled. No workflow run, actual native qualification, publication or owner approval is represented here.
