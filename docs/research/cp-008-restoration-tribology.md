@@ -44,7 +44,7 @@ Manual p. 39 explains grease migration along the wound rotating core over time, 
 | [SKF LGWM 2](https://www.skf.com/us/products/lubrication-management/lubricants/high-load-wide-temperature) | PAO/mineral calcium sulfonate complex, -40 to +110°C range | Clears only nominal published low-temperature screen; not approved for wound shaft, mixed lubricant or original liner. |
 | [SKF LGLT 2](https://www.skf.com/ca/en/products/lubrication-management/lubricants/low-temperature-extremely-high-speed) | Synthetic lithium, down to -50°C; high-speed bearing use | Clears nominal temperature screen only. Lower oil viscosity and different intended service require flex-core review. |
 
-Temperature screen is not a load/stability or expected life test. No replacement grease qualification found; seek technical data for the actual material and application rather than substituting the most sophisticated or expensive lubricant. No supplier contacted.
+**CP-022 refinement:** SKF [selection chart p.22](https://cdn.skfmediahub.skf.com/api/public/0947fa932013366d/pdf_preview_medium/0947fa932013366d_pdf_preview_medium.pdf#page=22) separates low temperature limit (LTL) from low temperature performance limit (LTPL); LGMT 2 LTL −30°C, LGWM 2 −40°C, LGLT 2 −50°C, all LTPL +10°C in the manufacturer's bearing-selection chart. Nominal lower range is not demonstrated reliable grease delivery/performance at −40°C in this flexible-core application. No qualified product. See [CP-022](cp-022-adversarial-verification.md). Temperature screen is not a load/stability or expected life test. No replacement grease qualification found; seek technical data for the actual material and application rather than substituting the most sophisticated or expensive lubricant. No supplier contacted.
 
 ## 3. Reproduction feasibility and controlled future validation
 
@@ -68,4 +68,4 @@ No active use is assumed. Log date, cumulative hours if known, inspection result
 - Flex-drive service: record hours and time in storage separately; factory 80–100 h sustained-use discussion plus condition-based review; do not extend service beyond worsening conditions.
 - After repair/modification, impact, relocation or unexplained change: repeat affected verification and assess dependencies before operation.
 
-No fabrication, chemical treatment, replacement purchase, lubrication on actual specimen or motor run is performed by this research. Unknown conditions do not become accepted defaults. 
+No fabrication, chemical treatment, replacement purchase, lubrication on actual specimen or motor run is performed by this research. Unknown conditions do not become accepted defaults.
