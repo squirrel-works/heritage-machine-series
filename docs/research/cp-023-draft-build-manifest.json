@@ -1,0 +1,237 @@
+{
+  "status": "DRAFT_NOT_RELEASED",
+  "source_link_ref": "c672364802eb7e06e5034eaf1e7a1caf611707f9",
+  "source_hashes": "SHA-256 of actual input bytes; caller must verify ref represents inputs",
+  "pandoc": "pandoc 3.1.11.1",
+  "xelatex": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+  "volumes": [
+    {
+      "volume": "volume-01-restoration",
+      "pages": 30,
+      "chapters": [
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/00-frontmatter.md",
+          "sha256": "41fff507a9657bdcc6948ee522ae6d75b23af18611973decfbfe17cfe9d1510d"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/01-history.md",
+          "sha256": "8fb0e67f577c1abd63981238dbeff80aefb1ba87c542a6eb5781b1923fd75c0d"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/02-identification.md",
+          "sha256": "6d18c28dd00e970e4e168c3273e04b990a719a068751d72f67417dca451e5e12"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/03-specifications.md",
+          "sha256": "0102511bda5ef9418f7e599d7f306ce42b81046dd394b473cf558d37cd04a90d"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/04-safety.md",
+          "sha256": "3140b002dff9fbc8d48519a0bc7706e2696733c7abc1852ecb2693d628516b0b"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/05-tools.md",
+          "sha256": "92ef64f56846d29813e9b4bf38529ba1eaa4dc23a9ea4d8a4f302cd294b82b6e"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/06-disassembly.md",
+          "sha256": "e92645fdc657c2d0435b68d14ee13f182e066cb9e30f8b65b7196e226e711fd8"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/07-cleaning.md",
+          "sha256": "d0dccab1f539f0285465e1ce7c893391568d32dc9c6bb2a6b45041ef126df2bf"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/08-paint.md",
+          "sha256": "c8094092a73f9e29fef071438fc6c3c15bf682b680bc5521ff5501be8a9d705a"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/09-motor.md",
+          "sha256": "7085e22ea50429a284467b95e23e006d310481b96ac47030401fab846d5feed9"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/10-flex-drive.md",
+          "sha256": "38ae66b3abcc600f526f85a9a99b9d7606cc883928b3332051d5e5a558f7f669"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/11-arbor.md",
+          "sha256": "897bc7a689af033e3f5b527308ea8db47c5e959e7300e478af6494184267c19e"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/12-reassembly.md",
+          "sha256": "1a1b55553af74ca31c1f3c2f65307fa07a26ecedd6c8e543d61603b96f33a455"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/appendix-a.md",
+          "sha256": "3c2cb4be39f5e944df1551771c9c6a9db75982009e540ccad64b2ee97ce51c5f"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/appendix-b.md",
+          "sha256": "5b704aa166966dd9498e980306afc70b427fe17e6220b79b5dc3a20be1a66506"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-01-restoration/index.md",
+          "sha256": "e1988430f1ada3f04fa5076f9b7680f6da7b7b0eb9b8c81e4453616d242725cc"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "volume-01-restoration.pdf",
+          "sha256": "8acbf0e1f8ad1614f60615107ebed7496246a5c7014dceb6f64c8f55ee0bab50"
+        },
+        {
+          "path": "volume-01-restoration.html",
+          "sha256": "145cfaabba85e8bf3e4c4aa835202689bb259cd102f6c41a6ca014364a4eadc6"
+        },
+        {
+          "path": "volume-01-restoration.epub",
+          "sha256": "a0c6f21431b95dcaad9dc6e607e76f6403b2cff33a0e52275c029aefc81029c1"
+        }
+      ]
+    },
+    {
+      "volume": "volume-02-calibration",
+      "pages": 4,
+      "chapters": [
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-02-calibration/00-frontmatter.md",
+          "sha256": "b86360af3fc738a7fa676c930c143ff3d34e81da596046686ddb6db5d37ffba0"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-02-calibration/01-reference-and-instruments.md",
+          "sha256": "87a983318ce0753b9a3aac5aed0257ca2962977fdca173e94f89274017465128"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-02-calibration/02-alignment-and-holds.md",
+          "sha256": "08046ee255b10c23f764d52373aa1beda001f9c1c824ed316d2523615299082f"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-02-calibration/index.md",
+          "sha256": "df8dd4cada3295c9d1067da1c4fe7901567be27900bc33859fd2688b679c61ee"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "volume-02-calibration.pdf",
+          "sha256": "10aea4c0685b7fd8510b7c291ea6b25a9d1e967123e6ce62bbf4e037ce859a39"
+        },
+        {
+          "path": "volume-02-calibration.html",
+          "sha256": "592422c36b8bffe4ced7a6312365adab7ea068b63cf59f31554e917f43b7b817"
+        },
+        {
+          "path": "volume-02-calibration.epub",
+          "sha256": "93c8ffed07eeb49e66b7aee595830388bccba73e659c00aa780f3b7fdd3cf315"
+        }
+      ]
+    },
+    {
+      "volume": "volume-03-fixtures",
+      "pages": 4,
+      "chapters": [
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-03-fixtures/00-frontmatter.md",
+          "sha256": "d35e88ba210ab6cd74d0aa5866ab5a7f16f65c865f5b38234eb73e49b78bbd53"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-03-fixtures/01-interface-and-datum-study.md",
+          "sha256": "d8fb5357e36aee9dabab2a98f66e506597e427d180dd008b2552f35be75c72c2"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-03-fixtures/02-validation-plan.md",
+          "sha256": "c8e225224c52b51dcede82622696bbd65f1ce6872bf8a4700bbefff812bdb068"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-03-fixtures/index.md",
+          "sha256": "a7cfcdee0404f1de67299e4ff602dcc1514f6b06724d1e63e5ed96c63344d629"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "volume-03-fixtures.pdf",
+          "sha256": "361ed122fbb9ce4ae0c556e04af2be424053325ac01dc1781d8fc4cc9d935db8"
+        },
+        {
+          "path": "volume-03-fixtures.html",
+          "sha256": "e676773a32aad5831c63646ab6e8f522d264dcd7a2f7c541152834272555865f"
+        },
+        {
+          "path": "volume-03-fixtures.epub",
+          "sha256": "f7fc3d9925ed64b42a341f2df0e552f822e4127f27c12af3e2f6dc08d104c50d"
+        }
+      ]
+    },
+    {
+      "volume": "volume-04-modernization",
+      "pages": 4,
+      "chapters": [
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-04-modernization/00-frontmatter.md",
+          "sha256": "a7526bfdff2b7252e24d4fc64ac7a53b008608a4fa994019be76f4044d795bdb"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-04-modernization/01-electrical-and-restart.md",
+          "sha256": "8f1c50a94545bbdcb5633ea9957456675d5583adc9adc0099a93562314006a4c"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-04-modernization/02-guarding-fence-and-dust.md",
+          "sha256": "310630e475dd7d980d552cd249e8706adf01fc6926af4020b7e8157e4500e891"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-04-modernization/index.md",
+          "sha256": "c2933a673d5d9c0ecad26fe327e82437a65327b7cdbe488a76d5d64b6d279180"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "volume-04-modernization.pdf",
+          "sha256": "3fd6cfd0e66db9f9e0c2d1de3eeab3c36c41382fe0a2c62f6f26529387268d32"
+        },
+        {
+          "path": "volume-04-modernization.html",
+          "sha256": "c8eb0432fb2474b595c3ded4264772ae2b3ae64f4547beb8e4b2131a504e6d78"
+        },
+        {
+          "path": "volume-04-modernization.epub",
+          "sha256": "d519205d31e736531675c16fd95e4dc10a1f7c1bd6c1e1ab63f387dc430e4718"
+        }
+      ]
+    },
+    {
+      "volume": "volume-05-engineering-reference",
+      "pages": 4,
+      "chapters": [
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-05-engineering-reference/00-frontmatter.md",
+          "sha256": "f3f9efda88977a057a17dda67bb402bbc6463e926418aabf14ab94350642f1ce"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-05-engineering-reference/01-claim-and-source-control.md",
+          "sha256": "4ca1c0598d93bf6d0ea23c75b5a0f4d61653a542ecdfbf202a6fa1561d2ff6ec"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-05-engineering-reference/02-release-matrix.md",
+          "sha256": "e217d3ff92308c732f81d9c5cf8ee290b4778b86c9454e0498f5d96b89b71747"
+        },
+        {
+          "path": "series/craftsman-113241680/manuscript/volume-05-engineering-reference/index.md",
+          "sha256": "79f65a9b7e4588e0cd396092e0939acf1429f26c67f8cd77dd403aa70cc8bfc0"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "volume-05-engineering-reference.pdf",
+          "sha256": "0d82c907321fc74f3dccea4acf13753e1036641cf8d22be11a2aeb64b3a88f15"
+        },
+        {
+          "path": "volume-05-engineering-reference.html",
+          "sha256": "697d36e388be6f78d5dc71ab08241ac82a1472c5185c019b8b430b85628466ed"
+        },
+        {
+          "path": "volume-05-engineering-reference.epub",
+          "sha256": "4da552a4f4467266bc080a39f173501f623714f1993f475c2d59e67c9e0845f1"
+        }
+      ]
+    }
+  ]
+}
