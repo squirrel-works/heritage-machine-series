@@ -7,3 +7,5 @@
 - [Fixture qualification](02-validation-plan.md)
 
 [Research register](../../../../docs/research/register.md).
+
+[Cross-volume topic traceability](../../../../docs/research/cp-024-topic-traceability.md).

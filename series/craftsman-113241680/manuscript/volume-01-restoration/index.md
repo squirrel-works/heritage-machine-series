@@ -19,3 +19,5 @@
 - [Appendix B — inspection record and service holds](appendix-b.md)
 
 [Current research register](../../../../docs/research/register.md). Existing volume placement is retained. CP-023 expands the twelve chapters and two appendices into independently consultable engineering references (purpose, applicability, specifications, analysis, tools/materials, procedure/holds, inspection/failure modes, verification, evidence, references and revision). See [CP-023 scope and verification](../../../../docs/research/cp-023-restoration-reference-structure.md). They remain drafts; unavailable physical content is explicitly held, not a finished publication.
+
+[Cross-volume topic traceability](../../../../docs/research/cp-024-topic-traceability.md).

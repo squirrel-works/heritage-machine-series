@@ -7,3 +7,5 @@
 - [Qualification and release matrix](02-release-matrix.md)
 
 [Research register](../../../../docs/research/register.md).
+
+[Cross-volume topic traceability](../../../../docs/research/cp-024-topic-traceability.md).
