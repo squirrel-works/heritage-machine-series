@@ -1,1 +1,9 @@
-# Placeholder for series/craftsman-113241680/manuscript/volume-03-fixtures/index.md
+# Fixtures — chapter index
+
+**Draft engineering reference — not released for fabrication, procurement, commissioning or operation.**
+
+- [Front matter](00-frontmatter.md)
+- [Mechanical interface and datum study](01-interface-and-datum-study.md)
+- [Fixture qualification](02-validation-plan.md)
+
+[Research register](../../../../docs/research/register.md).

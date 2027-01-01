@@ -1,1 +1,9 @@
-# Placeholder for series/craftsman-113241680/manuscript/volume-04-modernization/index.md
+# Modernization — chapter index
+
+**Draft engineering reference — not released for fabrication, procurement, commissioning or operation.**
+
+- [Front matter](00-frontmatter.md)
+- [Electrical controls and restart behavior](01-electrical-and-restart.md)
+- [Guarding, fence, blade and dust](02-guarding-fence-and-dust.md)
+
+[Research register](../../../../docs/research/register.md).
