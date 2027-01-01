@@ -1,0 +1,10 @@
+{
+  "name": "heritage-machine-series-research",
+  "private": true,
+  "scripts": {
+    "check:provenance": "node scripts/test-integrity-floor.mjs && node scripts/test-typed-endpoints.mjs && node scripts/test-machine-instrument-projection.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4"
+  }
+}
