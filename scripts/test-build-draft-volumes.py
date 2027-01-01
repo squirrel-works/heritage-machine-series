@@ -50,6 +50,30 @@ class ValidateInputs(unittest.TestCase):
         link = next(x for b in a["blocks"] if b["t"]=="Para" for x in b["c"] if x["t"]=="Link")
         self.assertEqual(link["c"][-1][0],f"{builder.REPO}/blob/{REF}/evidence.md")
 
+    def test_repeated_headings_across_chapters(self):
+        a = self.ast(WARNING + "## Purpose\n")
+        self.source = self.root / "second.md"
+        b = self.ast(WARNING + "## Purpose\n")
+        first = [x["c"][1][0] for x in a["blocks"] if x["t"] == "Header"]
+        second = [x["c"][1][0] for x in b["blocks"] if x["t"] == "Header"]
+        self.assertEqual(first, ["chapter-chapter-test","chapter-chapter-purpose"])
+        self.assertEqual(second, ["chapter-second-test","chapter-second-purpose"])
+        self.assertFalse(set(first) & set(second))
+
+    def test_local_fragment_rewritten(self):
+        a = self.ast(WARNING + "## Purpose\n\n[go](#purpose)\n")
+        link = next(x for b in a["blocks"] if b["t"]=="Para" for x in b["c"] if x["t"]=="Link")
+        self.assertEqual(link["c"][-1][0], "#chapter-chapter-purpose")
+        with self.assertRaisesRegex(ValueError,"Missing source heading fragment"):
+            self.ast(WARNING+"[broken](#missing)\n")
+
+    def test_rendered_duplicate_and_wrong_member(self):
+        with self.assertRaisesRegex(ValueError,"Duplicate rendered anchor"):
+            builder.validate_anchors({"v.html":"<h2 id='purpose'>A</h2><h2 id='purpose'>B</h2>"})
+        with self.assertRaisesRegex(ValueError,"Unresolved rendered anchor"):
+            builder.validate_anchors({"a.xhtml":"<a href='b.xhtml#x'>link</a>", "b.xhtml":"<h2 id='y'>B</h2>", "c.xhtml":"<h2 id='x'>C</h2>"})
+        builder.validate_anchors({"a.xhtml":"<a href='b.xhtml#x'>link</a>", "b.xhtml":"<h2 id='x'>B</h2>"})
+
     def test_no_release_or_git_output(self):
         for directory in ("series",".git"):
             with self.assertRaisesRegex(ValueError, "Draft artifacts"):

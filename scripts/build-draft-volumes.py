@@ -5,6 +5,8 @@ Requires Python 3, Pandoc, XeLaTeX, DejaVu fonts, Poppler.
 import argparse
 import hashlib
 import json
+import posixpath
+from html.parser import HTMLParser
 import re
 import subprocess
 import tempfile
@@ -34,8 +36,30 @@ def source_ast(path, root, ref):
         raise ValueError(f"Placeholder or missing draft warning: {path}")
     ast = json.loads(run("pandoc", "-f", "gfm", "-t", "json", str(path))[0])
 
+    # Each Markdown file is parsed independently. Repeated topic headings
+    # (Purpose, References, etc.) otherwise acquire duplicate IDs when the
+    # chapters are assembled into one volume. Namespace per chapter, preserving
+    # fragment-only links within that source; file links still point to GitHub.
+    prefix = "chapter-" + path.stem + "-"
+    header_ids = {}
+    def collect(v):
+        if isinstance(v, dict):
+            if v.get("t") == "Header":
+                old = v["c"][1][0]
+                if not old or old in header_ids:
+                    raise ValueError(f"Missing or duplicate heading ID in source: {path}: {old}")
+                header_ids[old] = prefix + old
+            for child in v.values():
+                collect(child)
+        elif isinstance(v, list):
+            for child in v:
+                collect(child)
+    collect(ast)
+
     def visit(v):
         if isinstance(v, dict):
+            if v.get("t") == "Header":
+                v["c"][1][0] = header_ids[v["c"][1][0]]
             if v.get("t") == "Table":
                 # GFM default-width columns can produce clipped LaTeX tables.
                 # Use explicit fractions for the present two- and three-column
@@ -49,7 +73,12 @@ def source_ast(path, root, ref):
             if v.get("t") in ("Link", "Image"):
                 target = v["c"][-1][0]
                 u = urlsplit(target)
-                if u.scheme or u.netloc or not u.path:
+                if not u.scheme and not u.netloc and not u.path and u.fragment and v.get("t") == "Link":
+                    old = unquote(u.fragment)
+                    if old not in header_ids:
+                        raise ValueError(f"Missing source heading fragment: {path} -> {target}")
+                    v["c"][-1][0] = "#" + quote(header_ids[old])
+                elif u.scheme or u.netloc or not u.path:
                     if u.scheme not in ("", "https", "http") or (u.netloc and not u.scheme):
                         raise ValueError(f"Unsupported URL: {path} -> {target}")
                 else:
@@ -67,6 +96,39 @@ def source_ast(path, root, ref):
                 visit(child)
     visit(ast)
     return ast
+
+class Anchors(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids = set()
+        self.hrefs = []
+    def handle_starttag(self, tag, attrs):
+        for field, value in attrs:
+            if field == "id" and value:
+                if value in self.ids:
+                    raise ValueError(f"Duplicate rendered anchor: {value}")
+                self.ids.add(value)
+            elif field == "href" and value:
+                self.hrefs.append(value)
+
+def read_anchors(text):
+    result = Anchors()
+    result.feed(text)
+    return result
+
+def validate_anchors(documents):
+    # Keyed by rendered HTML/XHTML member path. For package-local fragments
+    # require the exact target document and named ID, not just a matching ID
+    # somewhere else in the EPUB. External links are not fetched.
+    parsed = {name: read_anchors(text) for name, text in documents.items()}
+    for name, doc in parsed.items():
+        for href in doc.hrefs:
+            u = urlsplit(href)
+            if u.scheme or u.netloc or not u.fragment:
+                continue
+            target = posixpath.normpath(posixpath.join(posixpath.dirname(name), unquote(u.path))) if u.path else name
+            if target not in parsed or unquote(u.fragment) not in parsed[target].ids:
+                raise ValueError(f"Unresolved rendered anchor: {name} -> {href}")
 
 def font_check(pdf):
     listing, _ = run("pdffonts", str(pdf))
@@ -126,9 +188,11 @@ def build(root, out, ref):
                 raise ValueError(f"PDF typography warning: {volume}: {err}")
             run("pandoc","-f","json",str(base),"-s","-t","html5","-M",f"pagetitle={title}","-o",str(html))
             run("pandoc","-f","json",str(base),"-t","epub3","-M",f"title={title}","-M","lang=en-US","-o",str(epub))
+            validate_anchors({html.name: html.read_text(encoding="utf-8")})
             with ZipFile(epub) as z:
                 if z.testzip() or z.read("mimetype") != b"application/epub+zip" or "META-INF/container.xml" not in z.namelist():
                     raise ValueError(f"Invalid EPUB archive: {epub}")
+                validate_anchors({name:z.read(name).decode("utf-8") for name in z.namelist() if name.endswith(".xhtml")})
         pages = font_check(pdf)
         manifest["volumes"].append({"volume":volume,"pages":pages,
             "chapters":[{"path":p.relative_to(root).as_posix(),"sha256":sha(p)} for p in paths],
