@@ -7,3 +7,5 @@
 - [Alignment sequence and acceptance holds](02-alignment-and-holds.md)
 
 [Research register](../../../../docs/research/register.md).
+
+[Cross-volume topic traceability](../../../../docs/research/cp-024-topic-traceability.md).
