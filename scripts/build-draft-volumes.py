@@ -184,7 +184,8 @@ def build(root, out, ref):
             # now structured engineering references. Headings remain with text.
             layout = Path(td) / "reference-layout.tex"
             layout.write_text(r"\usepackage{titlesec}" + "\n" +
-                              r"\titlespacing*{\subsection}{0pt}{0.60em}{0.3em}" + "\n",
+                              r"\titlespacing*{\subsection}{0pt}{0.60em}{0.3em}" + "\n" +
+                              r"\clubpenalty=10000\widowpenalty=10000\displaywidowpenalty=10000\brokenpenalty=10000" + "\n",
                               encoding="utf-8")
             _, err = run("pandoc", "-f", "json", str(latex), "-o", str(pdf), "--pdf-engine=xelatex",
                          "--include-in-header",str(layout),

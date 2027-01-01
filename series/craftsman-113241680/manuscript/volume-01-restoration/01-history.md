@@ -37,7 +37,7 @@ Original source metadata and privately retained plate photos if later provided; 
 
 ## Procedure
 
-**Desk procedure:** distinguish catalog publication, manual print date, model designation and observed specimen label. Record the exact source and retrieval edition before attributing each statement. Any archive inquiry or purchase is held pending owner approval. Do not scrape a plate or remove parts merely to pursue history.
+**Desk procedure:** distinguish catalog publication, manual print date, model designation and observed specimen label. Record each source, retrieval edition and locator before attribution. Archive inquiries or purchases require owner approval. Never scrape plates or remove parts to research history.
 
 ## Inspection Criteria
 
