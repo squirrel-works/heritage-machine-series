@@ -26,7 +26,7 @@ The factory documents a removable wound core, casing/liner, unequal ferrules, se
 
 ## Analysis
 
-The 680/691 visual comparison yields 100/104 shared identifiers in Figs.1–2 including all 52 Fig.2 identifiers. Matching IDs do not establish description or wear equivalence: Fig.1:37 9426307 shows Type T versus Type AB and Fig.1:15 STD541031 jam versus ordinary hex wording (CP-022). The 690 and Canadian lead records not image-matched. The 3/16 motor key does not size the square flexible core. Nominal 1 HP/3450 rpm torque ≈2.064 N·m is not a design allowable or stall/transient rating; radius, direction, speed, fatigue, temperature, supports and containment affect service. Manufacturer shaft-selection rotation language refers to the driving end; copying a CCW label from the opposite viewpoint can reverse meaning. Record named reference end before comparison. SKF LGMT2 LTL −30°C fails the nominal −40 screen; LGWM2 and LGLT2 show nominal −40/−50°C LTL but the SKF bearing chart distinguishes +10°C LTPL. Lower startup limit is not reliable delivery/service at that temperature, and rolling-bearing LTPL does not establish flexible-core performance. No modern grease chosen.
+The 680/691 comparison found 100/104 matching IDs (all 52 Fig.2). Same-ID descriptions differ: Fig.1:37 9426307 type T vs AB and Fig.1:15 STD541031 jam vs ordinary hex. Fit/wear remain unknown; 690/Canadian leads are catalog-only. The motor key does not size the square core. Nominal 1 HP/3450 rpm torque ≈2.064 N·m is not an allowable or stall/transient torque. Radius, rotation, speed, fatigue, heat, supports and containment matter. Supplier driving-end direction versus motor shaft-end viewpoint may reverse the verbal label; document datum. SKF LGMT2 LTL −30°C fails the nominal −40°C screen; LGWM2/LGLT2 LTL −40/−50°C but bearing-chart LTPL +10°C. Startup limit does not show reliable grease delivery in this flexible-core service, nor does bearing LTPL establish flexible-core performance. No grease approved.
 
 ## Required Tools
 
@@ -64,12 +64,10 @@ A for source identities/instructions and exact catalog properties, B for arithme
 
 ## References
 
-- [CP-004 interfaces](../../../../docs/research/cp-004-drive.md)
-- [CP-011 visual donor comparison](../../../../docs/research/cp-011-visual-donor-motor-specimen.md)
+- [CP-004 interfaces](../../../../docs/research/cp-004-drive.md); [CP-011 visual donor comparison](../../../../docs/research/cp-011-visual-donor-motor-specimen.md)
 - [CP-022 V22-01–06](../../../../docs/research/cp-022-adversarial-verification.md)
-- [CP-008 lubrication](../../../../docs/research/cp-008-restoration-tribology.md)
-- [Lubricant register](../../LUBRICANTS.csv)
+- [CP-008 lubrication](../../../../docs/research/cp-008-restoration-tribology.md); [Lubricant register](../../LUBRICANTS.csv)
 
 ## Revision Notes
 
-2027-01-01 — CP-023 expands the historical first-pass chapter into consistent HMS-DEC-0011/0027 reference fields. Incorporates CP-022 evidence scope and applicable corrections. Source facts, accepted decisions and physical holds retained; no new physical measurement, approved material, service procedure or released specification.
+2027-01-01 — CP-023: expanded HMS-DEC-0011/0027 fields and applicable CP-022 findings; source scope, accepted decisions and physical/release holds unchanged.

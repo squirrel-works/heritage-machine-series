@@ -23,7 +23,7 @@ CP-009 establishes measurement intake and an uncertainty example; CP-008 prospec
 | Electrical/control | Pending | Qualified ratings, isolation, protection and restart assessment |
 | Guarding and blade | Pending | Complete safety functions and actual compatibility |
 | Calibration | Pending | Instruments, datums, actual uncertainty and accepted limits |
-| Restoration/lubrication | Pending | Actual surfaces, condition and compatible process |
+| Restoration / lubrication | Pending | Actual surfaces, condition and compatible process |
 | Release | Not authorized | Physical, technical and owner review |
 
 ## Analysis
@@ -74,4 +74,4 @@ B for proposed record method and documentary audit. No C measurements. Actual re
 
 ## Revision Notes
 
-2027-01-01 — CP-023 expands the historical first-pass chapter into consistent HMS-DEC-0011/0027 reference fields. Incorporates CP-022 evidence scope and applicable corrections. Source facts, accepted decisions and physical holds retained; no new physical measurement, approved material, service procedure or released specification.
+2027-01-01 — CP-023: expanded HMS-DEC-0011/0027 fields and applicable CP-022 findings; source scope, accepted decisions and physical/release holds unchanged.

@@ -179,7 +179,15 @@ def build(root, out, ref):
             latex = Path(td) / "pdf.json"
             latex.write_text(json.dumps(pdf_ast,ensure_ascii=False),encoding="utf-8")
             pdf, html, epub = [out / (volume + ext) for ext in (".pdf",".html",".epub")]
+            # Consistent compact subsection spacing retains 10pt body and
+            # 0.75in margins while avoiding revision-only spill pages in the
+            # now structured engineering references. Headings remain with text.
+            layout = Path(td) / "reference-layout.tex"
+            layout.write_text(r"\usepackage{titlesec}" + "\n" +
+                              r"\titlespacing*{\subsection}{0pt}{0.60em}{0.3em}" + "\n",
+                              encoding="utf-8")
             _, err = run("pandoc", "-f", "json", str(latex), "-o", str(pdf), "--pdf-engine=xelatex",
+                         "--include-in-header",str(layout),
                          "-V", "mainfont=DejaVu Serif", "-V","sansfont=DejaVu Sans",
                          "-V","monofont=DejaVu Sans Mono", "-V", "geometry:margin=0.75in",
                          "-V","fontsize=10pt","-V","papersize=letter",

@@ -20,7 +20,7 @@ Sears publication 62868, form SP4768-3, records the 113.241680 in a November 198
 |---|---|---|
 | 62868 / SP4768-3, 11/85 | Sears documented a 10-in flexible-drive model 113.241680 | Printing date, not unit date |
 | SP4895-4, 8/87 | Separate 113.241691 documentation, including its extension and hold-down references | Not 680 original configuration |
-| Catalog holding SILNMAHTL_18420 | Potential period catalog evidence | Exact page and attribution unconfirmed |
+| Smithsonian holding | Potential period catalog evidence | Exact page and attribution unconfirmed |
 | HE9802 photographed 62855 | Another motor bearing marking C55DFC-2045 | Not the owner’s motor or OEM proof |
 
 ## Analysis
@@ -69,4 +69,4 @@ A for documented Sears model/edition and manufacturer wording; B for provenance 
 
 ## Revision Notes
 
-2027-01-01 — CP-023 expands the historical first-pass chapter into consistent HMS-DEC-0011/0027 reference fields. Incorporates CP-022 evidence scope and applicable corrections. Source facts, accepted decisions and physical holds retained; no new physical measurement, approved material, service procedure or released specification.
+2027-01-01 — CP-023: expanded HMS-DEC-0011/0027 fields and applicable CP-022 findings; source scope, accepted decisions and physical/release holds unchanged.
